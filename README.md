@@ -1,7 +1,7 @@
 <h1 align="center">Akshaya Baitinti</h1>
 <p align="center"><strong>Secure applications. Reliable data. Practical solutions.</strong></p>
 <p align="center">Software Development · Data Engineering · Cybersecurity</p>
-<p align="center"><a href="https://akshayabaitinti.netlify.app/">Explore my featured project</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/akshaya-baitinti-ab68a42a8/">Connect on LinkedIn</a></p>
+&nbsp; · &nbsp; <a href="https://www.linkedin.com/in/akshaya-baitinti-ab68a42a8/">Connect on LinkedIn</a></p>
 
 ## Projects
 
