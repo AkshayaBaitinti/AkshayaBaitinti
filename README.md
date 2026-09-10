@@ -11,7 +11,7 @@
 <h2>Enterprise Data Quality &amp; Governance Platform</h2>
 <p><strong>Turn messy business data into clear, actionable quality reports.</strong></p>
 <p>A project that checks data for missing values, duplicates, and inconsistent records, then helps teams understand and track what needs attention.</p>
-<p><strong><a href="https://akshayabaitinti.netlify.app/">▶ Open the interactive project</a></strong></p>
+<p><strong><a href="https://akshayabaitinti.netlify.app/">▶ Open the project</a></strong></p>
 <p>No installation or sign-in required. The first load may take a minute.</p>
 <hr>
 <h3>Explore the workflow</h3>
