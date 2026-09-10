@@ -22,6 +22,11 @@ A platform for connecting people through skill exchange, developed with a seven-
 **Stack:** Next.js · TypeScript · FastAPI · PostgreSQL · Supabase
 
 ### Enterprise Data Quality & Governance Platform
+
+**[View my live project →](https://akshayabaitinti.netlify.app/)**
+
+Explore the interactive demo to see data-quality checks, exception tracking, and downloadable reports in action. No installation or sign-in required.
+
 A data-quality platform for detecting exceptions and making validation results easier to act on.
 
 - Built Python ETL pipelines and SQL checks for duplicates, missing values, referential integrity, and business-rule exceptions.
