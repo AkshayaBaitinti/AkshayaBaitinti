@@ -8,7 +8,7 @@ I build secure applications and reliable data workflows. I’m a Computer Scienc
 
 ---
 
-## Selected projects
+##projects
 
 ### XSkill — Skill-exchange platform
 **Co-Founder & Full Stack Developer**
