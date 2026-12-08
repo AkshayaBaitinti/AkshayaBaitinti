@@ -1,6 +1,6 @@
 <h1 align="center">Akshaya Baitinti</h1>
-<p align="center"><strong>Secure applications. Reliable data. Practical solutions.</strong></p>
-<p align="center">Software Development · Data Engineering · Cybersecurity</p>
+<p align="center"><strong>Building thoughtful technology for real-world problems.</strong></p>
+<p align="center">Full-Stack Development · Artificial Intelligence · Data Engineering</p>
 &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/akshaya-baitinti-ab68a42a8/">Connect on LinkedIn</a></p>
 
 ## Projects
